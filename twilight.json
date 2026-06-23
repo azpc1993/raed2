@@ -1133,6 +1133,16 @@
                     "maxLength": 30
                 }
             ]
+        },
+        {
+            "key": "3d41f5e6-47f0-4964-9ab8-9b81c547b952",
+            "title": {
+                "en": "products",
+                "ar": "منتج خاص"
+            },
+            "icon": "sicon-table",
+            "path": "products-slider.twi",
+            "fields": []
         }
     ],
     "support_url": "https://salla.com/",
